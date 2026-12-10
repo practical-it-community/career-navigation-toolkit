@@ -1,0 +1,47 @@
+schema_version: 1.0
+pack_id: career-navigation-toolkit
+version: 1.0.0
+tier: free-adoption
+status: manufactured-pending-final-review-and-hosting
+publication_id: ai-career-path-01
+reader_outcome: Build an evidence-based career exploration and development plan in
+  approximately one working day.
+assets:
+- path: CHANGELOG.md
+  sha256: c02e63eb8a5e890569aabda3e52dceb07197beda06fb308d4abbb8cc52dbe96e
+- path: CONTRIBUTING.md
+  sha256: 9a85344148ec98e1cc360f9a475c9a7e736a54f3eb0a633b5726f7539b02c2a0
+- path: LICENSE.md
+  sha256: dd37a5d5831603dfe179df257b85a20e741e7c39742a51a67197efd7664304d6
+- path: README.md
+  sha256: bf2fdd567a6bda177fcef8989f2ba7e835cf402f361e3f8c0ed6a5db2949e2dd
+- path: START-HERE.docx
+  sha256: f3ba7bb9e7be66c8fe67c20a825a74486d859677d4a64c0b3326798bd9c88e0d
+- path: START-HERE.pdf
+  sha256: b8b213595da869204219cca1593ecbcf2e0c76f4a3a71a46bb390da81f34aff1
+- path: checklists/Career-Plan-Validation.docx
+  sha256: b3126909e07f0c9d5b315d00346cde1d93f03b911eea778673655d51dee90a4b
+- path: checklists/Career-Plan-Validation.pdf
+  sha256: aec2311b1a5e340df7bdbaac4560d71ad09c5a0e5e9f996cb4f736b8e782c52e
+- path: examples/Worked-Career-Case-Study.docx
+  sha256: ad822ce6f1ceb0fddb4bf2ae55836a2c1f9d4445e647d17594d13b134577ac4c
+- path: examples/Worked-Career-Case-Study.pdf
+  sha256: c63ec9c7318c0ad38a68864a5f59acba3caca1dbf41ca4ca01849dffe88ec2fa
+- path: prompts/AI-Career-Discovery-Prompts.docx
+  sha256: d1112fd31ed0a5b9cd9960251c2d3f95cee19c3a956e985b115796bfeb84ef5a
+- path: prompts/AI-Career-Discovery-Prompts.md
+  sha256: 03b291cad0a6d430393c4dbd959e149b868feeda643522d74ed929a66245a498
+- path: prompts/AI-Career-Discovery-Prompts.pdf
+  sha256: b1931eca280df796805e1f0bf30d42beddea166b2b531e59dd90ef28c9b0bdba
+- path: workbooks/Career-Navigation-Workbook.xlsx
+  sha256: 99d89743a10b927d63cb75a305454df0136712a04a8d03dc1da0dfce636ad5f0
+qa:
+  accessibility: review pending; editable formats and PDF provided
+  technical: workbook formula scan passed; example prompts not independently tested
+    across AI platforms
+  editability: editable DOCX and XLSX manufactured
+  packaging: checksum manifest created; final release verification pending
+approval:
+  adoption_approval: approved
+  commercial_ip_approval: not_applicable
+checksum: null
